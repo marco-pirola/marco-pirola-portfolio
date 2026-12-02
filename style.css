@@ -179,6 +179,42 @@ img { display: block; max-width: 100%; }
 .client-card-footer .text-link { margin-top: 0; }
 .client-card + .client-card { margin-top: 18px; }
 
+/* --- PREZZI --- */
+
+.pricing { border-bottom: 1px solid var(--line-soft); }
+.pricing-intro { margin: 54px 0 48px; }
+.pricing-intro h2 { font-size: clamp(44px, 6vw, 74px); line-height: 0.98; font-weight: 700; letter-spacing: -0.065em; }
+.pricing-intro h2 span { color: #85858d; }
+.pricing-intro p { margin-top: 24px; color: var(--muted); }
+
+.pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+
+.price-card { padding: 34px; border: 1px solid var(--line); background: var(--surface); }
+.price-card-main { position: relative; border-color: #55555c; background: var(--surface-2); }
+.price-badge { position: absolute; top: 24px; right: 24px; padding: 5px 11px; border-radius: 999px; background: #f5c542; color: #09090b; font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+
+.price-name { font-size: clamp(30px, 3.6vw, 42px); line-height: 1; font-weight: 700; letter-spacing: -0.055em; }
+.price-amount { margin-top: 14px; font-size: clamp(56px, 7vw, 88px); line-height: 1; font-weight: 700; letter-spacing: -0.07em; }
+.price-label { color: var(--dim); font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; }
+
+.price-list { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line-soft); list-style: none; }
+.price-list li { position: relative; padding: 6px 0 6px 24px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.price-list li::before { content: "—"; position: absolute; left: 0; color: var(--dim); }
+
+.price-card-both { width: calc(50% - 9px); margin: 18px auto 0; }
+.price-card-both .price-list { margin-top: 16px; }
+
+.price-extra { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line-soft); }
+.price-extra span { color: var(--muted); font-size: 14px; }
+.price-extra strong { font-size: 36px; line-height: 1; font-weight: 700; letter-spacing: -0.06em; }
+
+.pricing-excluded { width: calc(50% - 9px); margin: 44px auto 0; padding: 0 34px; }
+.pricing-excluded ul { margin-top: 14px; list-style: none; }
+.pricing-excluded li { position: relative; padding: 6px 0 6px 24px; color: #85858d; font-size: 13px; line-height: 1.55; }
+.pricing-excluded li::before { content: "×"; position: absolute; left: 0; color: var(--dim); }
+
+.pricing-cta { display: flex; justify-content: center; margin-top: 56px; }
+
 .contact { padding-top: 90px; padding-bottom: 90px; }
 .contact-panel { overflow: hidden; border: 1px solid var(--line); background: var(--surface); padding: 28px; }
 .contact-content { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; padding: 72px 50px 55px; }
@@ -213,6 +249,8 @@ img { display: block; max-width: 100%; }
   .contact-actions { width: 100%; }
   .contact-button { width: 100%; }
   .client-card-footer { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .pricing-grid { grid-template-columns: 1fr; }
+  .price-card-both, .pricing-excluded { width: 100%; }
 }
 
 @media (max-width: 700px) {
@@ -240,6 +278,9 @@ img { display: block; max-width: 100%; }
   .project-thumb { height: 245px; }
   .client-card { padding: 22px; }
   .client-quote { font-size: 17px; }
+  .price-card { padding: 22px; }
+  .pricing-excluded { padding: 0 22px; }
+  .pricing-cta .button { width: 100%; }
   .contact-panel { padding: 18px; }
   .contact-content { padding: 55px 18px 30px; }
   .contact-content h2 { font-size: clamp(48px, 14vw, 75px); }
