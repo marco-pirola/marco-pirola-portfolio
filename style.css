@@ -50,6 +50,7 @@ img { display: block; max-width: 100%; }
 .container { width: min(var(--max-width), calc(100% - 48px)); margin-inline: auto; }
 .section { padding: 120px 0; }
 .mono { font-family: var(--mono); }
+.icon { display: block; width: 12px; height: 12px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: square; }
 
 .nav-wrap {
   position: fixed; z-index: 100; top: 0; left: 0; right: 0;
@@ -233,7 +234,7 @@ img { display: block; max-width: 100%; }
 .footer { border-top: 1px solid var(--line-soft); }
 .footer-inner { min-height: 90px; display: flex; align-items: center; justify-content: space-between; color: var(--dim); font-family: var(--mono); font-size: 9px; letter-spacing: 0.07em; text-transform: uppercase; }
 .footer-links { display: flex; gap: 22px; }
-.footer-links a { transition: color 0.2s ease; }
+.footer-links a { display: inline-flex; align-items: center; gap: 8px; transition: color 0.2s ease; }
 .footer-links a:hover { color: var(--text); }
 
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.75s ease, transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1); }
